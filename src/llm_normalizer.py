@@ -17,6 +17,9 @@ from pydantic import BaseModel
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 CACHE_FILE = PROJECT_ROOT / "data" / "cache" / "llm_normalizations.json"
+SELECTED_GEMINI_MODEL_FILE = (
+    PROJECT_ROOT / "data" / "cache" / "selected_gemini_model.txt"
+)
 PROMPT_VERSION = "1.0"
 
 DEFAULT_MODELS = {
@@ -55,6 +58,8 @@ ACRONYM_LOOKUP = {
     "SHLD": "shoulder",
     "MED": "median",
 }
+
+_selected_gemini_model = None
 
 SYSTEM_PROMPT = """
 You are an expert Transportation Data Architecture Engine.
@@ -222,33 +227,82 @@ def call_gemini(user_prompt: str, model_name: str) -> NormalizedMetadata:
     return NormalizedMetadata.model_validate_json(response.text)
 
 
-def call_gemini_with_fallback(user_prompt: str):
-    """Try each Gemini model until one works. Returns (result, model_used)."""
-    global _last_gemini_model
+def call_gemini_batch_with_fallback(
+    batch_prompt: str,
+) -> tuple[list[NormalizedMetadata], str]:
+    """
+    Select one working Gemini model once, save it, and use only that
+    model for every later batch and restarted run.
 
+    If the selected model later fails, this function raises the error.
+    Your terminal retry loop can wait and restart using the same model.
+    """
     override = os.environ.get("GEMINI_MODEL")
-    chain = [override] if override else GEMINI_MODEL_CHAIN
 
+    # If explicitly set, always use only that model.
+    if override:
+        results = call_gemini_batch(batch_prompt, override)
+        return results, override
+
+    # If a model was already selected, use only it.
+    if SELECTED_GEMINI_MODEL_FILE.exists():
+        selected_model = SELECTED_GEMINI_MODEL_FILE.read_text(
+            encoding="utf-8"
+        ).strip()
+
+        while True:
+            try:
+                print(f"  Using selected Gemini model: {selected_model}")
+                results = call_gemini_batch(batch_prompt, selected_model)
+                return results, selected_model
+
+            except Exception as exc:
+                temporary_error = any(
+                    code in str(exc)
+                    for code in ("503", "429", "UNAVAILABLE", "RESOURCE_EXHAUSTED")
+                )
+
+                if not temporary_error:
+                    raise
+
+                print(
+                    f"  Temporary Gemini error. Waiting 60 seconds, "
+                    f"then retrying {selected_model}..."
+                )
+                time.sleep(60)
+
+    # First batch only: try models until one works.
     last_error = None
-    for model_name in chain:
+
+    for model_name in GEMINI_MODEL_CHAIN:
         try:
-            result = call_gemini(user_prompt, model_name)
+            results = call_gemini_batch(batch_prompt, model_name)
         except Exception as exc:
-            if not any(
+            temporary_error = any(
                 code in str(exc)
                 for code in ("503", "404", "429", "UNAVAILABLE", "NOT_FOUND")
-            ):
+            )
+
+            if not temporary_error:
                 raise
+
             print(f"  {model_name} unavailable, trying next model...")
             last_error = exc
             continue
 
-        if model_name != _last_gemini_model:
-            print(f"  Using Gemini model: {model_name}")
-            _last_gemini_model = model_name
-        return result, model_name
+        SELECTED_GEMINI_MODEL_FILE.parent.mkdir(
+            parents=True,
+            exist_ok=True,
+        )
+        SELECTED_GEMINI_MODEL_FILE.write_text(
+            model_name,
+            encoding="utf-8",
+        )
 
-    raise RuntimeError("All Gemini models in the chain failed.") from last_error
+        print(f"  Selected Gemini model for this run: {model_name}")
+        return results, model_name
+
+    raise RuntimeError("No Gemini model in GEMINI_MODEL_CHAIN was available.") from last_error
 
 def build_batch_user_prompt(records: list[dict]) -> str:
     """Build one prompt containing several metadata records."""
@@ -310,39 +364,6 @@ def call_gemini_batch(
         return BatchNormalizedMetadata.model_validate(parsed).items
 
     return BatchNormalizedMetadata.model_validate_json(response.text).items
-
-
-def call_gemini_batch_with_fallback(
-    batch_prompt: str,
-) -> tuple[list[NormalizedMetadata], str]:
-    """Try Gemini models until one successfully normalizes the batch."""
-    global _last_gemini_model
-
-    override = os.environ.get("GEMINI_MODEL")
-    chain = [override] if override else GEMINI_MODEL_CHAIN
-    last_error = None
-
-    for model_name in chain:
-        try:
-            results = call_gemini_batch(batch_prompt, model_name)
-        except Exception as exc:
-            if not any(
-                code in str(exc)
-                for code in ("503", "404", "429", "UNAVAILABLE", "NOT_FOUND")
-            ):
-                raise
-
-            print(f"  {model_name} unavailable, trying next model...")
-            last_error = exc
-            continue
-
-        if model_name != _last_gemini_model:
-            print(f"  Using Gemini model: {model_name}")
-            _last_gemini_model = model_name
-
-        return results, model_name
-
-    raise RuntimeError("All Gemini models in the chain failed.") from last_error
 
 
 def normalize_metadata_batch(
@@ -528,3 +549,66 @@ def normalize_metadata(
     save_cache(cache)
 
     return normalized, source, False
+def main() -> None:
+    """Normalize all input variables and save results to the cache only."""
+    import argparse
+
+    import pandas as pd
+
+    parser = argparse.ArgumentParser(description="Run LLM normalization only.")
+    parser.add_argument(
+        "--input",
+        default=str(
+            PROJECT_ROOT / "data" / "raw_states" / "hsis_raw_schema.csv"
+        ),
+    )
+    parser.add_argument(
+        "--llm_provider",
+        choices=["gemini", "openai", "offline"],
+        default="gemini",
+    )
+    args = parser.parse_args()
+
+    try:
+        df = pd.read_csv(args.input, dtype=str, encoding="utf-8")
+    except UnicodeDecodeError:
+        df = pd.read_csv(args.input, dtype=str, encoding="cp1252")
+
+    df = df.fillna("")
+    df.columns = [column.strip() for column in df.columns]
+
+    required_columns = [
+        "State",
+        "File",
+        "Variable_Name",
+        "Description",
+        "Field_Type",
+    ]
+
+    missing = [column for column in required_columns if column not in df.columns]
+    if missing:
+        raise ValueError(f"Input is missing columns: {missing}")
+
+    df = df[required_columns].apply(lambda column: column.str.strip())
+    df = df[df["Variable_Name"] != ""]
+    df = df.drop_duplicates(
+        subset=["State", "File", "Variable_Name"]
+    ).reset_index(drop=True)
+
+    print(f"Normalizing {len(df)} variables...")
+
+    results = normalize_metadata_batch(
+        df.to_dict("records"),
+        llm_provider=args.llm_provider,
+    )
+
+    cache_hits = sum(cache_hit for _, _, cache_hit in results)
+
+    print("\nNormalization complete.")
+    print(f"Cache hits: {cache_hits}")
+    print(f"New normalizations: {len(results) - cache_hits}")
+    print(f"Saved cache: {CACHE_FILE}")
+
+
+if __name__ == "__main__":
+    main()
