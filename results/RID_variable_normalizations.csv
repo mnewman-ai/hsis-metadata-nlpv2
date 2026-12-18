@@ -1,0 +1,235 @@
+State,File,Variable_Name,Description,Field_Type,description,domain_category,standard_name,unit_type,normalization_source,model
+FL,all,AADT2010,Traffic Data,,Annual Average Daily Traffic for the year 2010,Traffic Volume,annual_average_daily_traffic_2010,vehicles per day,gemini,gemini-3.1-flash-lite
+FL,all,AADT2011,Traffic Data,,Annual Average Daily Traffic for the year 2011,Traffic Volume,annual_average_daily_traffic_2011,vehicles per day,gemini,gemini-3.1-flash-lite
+FL,all,AADT2012,Traffic Data,,Annual Average Daily Traffic for the year 2012,Traffic Volume,annual_average_daily_traffic_2012,vehicles per day,gemini,gemini-3.1-flash-lite
+FL,all,AADT2013,Traffic Data,,Annual Average Daily Traffic for the year 2013,Traffic Volume,annual_average_daily_traffic_2013,vehicles per day,gemini,gemini-3.1-flash-lite
+FL,all,ATMSIncidents2011to2013,"511 Data - Incidents, construction, congestion, weather, etc.",,Count of incidents recorded in the Advanced Traffic Management System from 2011 to 2013,Incident Management,atms_incident_count_2011_2013,count,gemini,gemini-3.1-flash-lite
+FL,all,FLProjects,Construction Projects,,List or count of Florida Department of Transportation construction projects,Construction,florida_dot_projects,not specified,gemini,gemini-3.1-flash-lite
+FL,all,FloridaDOTImagery,Aerial Imagery (by county),,Aerial imagery provided by the Florida Department of Transportation categorized by county,Geospatial,florida_dot_imagery,not specified,gemini,gemini-3.1-flash-lite
+FL,all,GHCN,Global Historical Climatology Network,,Data from the Global Historical Climatology Network,Weather,global_historical_climatology_network_data,not specified,gemini,gemini-3.1-flash-lite
+FL,all,NAIP2013,Aerial Imagery (by county),,National Agriculture Imagery Program aerial imagery for 2013 by county,Geospatial,naip_2013_imagery,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Off2005,Crash Data (Off System),,Crash data occurring on road systems not maintained by the state for 2005,Crash Data,off_system_crash_data_2005,count,gemini,gemini-3.1-flash-lite
+FL,all,Off2006,Crash Data (Off System),,Count of crashes occurring off-system in the year 2006,crash_statistics,crash_count_off_system_2006,count,gemini,gemini-3.1-flash-lite
+FL,all,Off2007,Crash Data (Off System),,Count of crashes occurring off-system in the year 2007,crash_statistics,crash_count_off_system_2007,count,gemini,gemini-3.1-flash-lite
+FL,all,Off2008,Crash Data (Off System),,Count of crashes occurring off-system in the year 2008,crash_statistics,crash_count_off_system_2008,count,gemini,gemini-3.1-flash-lite
+FL,all,Off2009,Crash Data (Off System),,Count of crashes occurring off-system in the year 2009,crash_statistics,crash_count_off_system_2009,count,gemini,gemini-3.1-flash-lite
+FL,all,Off2010,Crash Data (Off System),,Count of crashes occurring off-system in the year 2010,crash_statistics,crash_count_off_system_2010,count,gemini,gemini-3.1-flash-lite
+FL,all,Off2011,Crash Data (Off System),,Count of crashes occurring off-system in the year 2011,crash_statistics,crash_count_off_system_2011,count,gemini,gemini-3.1-flash-lite
+FL,all,Off2012,Crash Data (Off System),,Count of crashes occurring off-system in the year 2012,crash_statistics,crash_count_off_system_2012,count,gemini,gemini-3.1-flash-lite
+FL,all,On2005,Crash Data (On System),,Count of crashes occurring on-system in the year 2005,crash_statistics,crash_count_on_system_2005,count,gemini,gemini-3.1-flash-lite
+FL,all,On2006,Crash Data (On System),,Count of crashes occurring on-system in the year 2006,crash_statistics,crash_count_on_system_2006,count,gemini,gemini-3.1-flash-lite
+FL,all,On2007,Crash Data (On System),,Count of crashes occurring on-system in the year 2007,crash_statistics,crash_count_on_system_2007,count,gemini,gemini-3.1-flash-lite
+FL,all,On2008,Crash Data (On System),,Crash data occurring on the state highway system for the year 2008,crash,crash_on_system_2008,not specified,gemini,gemini-3.1-flash-lite
+FL,all,On2009,Crash Data (On System),,Crash data occurring on the state highway system for the year 2009,crash,crash_on_system_2009,not specified,gemini,gemini-3.1-flash-lite
+FL,all,On2010,Crash Data (On System),,Crash data occurring on the state highway system for the year 2010,crash,crash_on_system_2010,not specified,gemini,gemini-3.1-flash-lite
+FL,all,On2011,Crash Data (On System),,Crash data occurring on the state highway system for the year 2011,crash,crash_on_system_2011,not specified,gemini,gemini-3.1-flash-lite
+FL,all,On2012,Crash Data (On System),,Crash data occurring on the state highway system for the year 2012,crash,crash_on_system_2012,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Ooff2005,Crash Data (Off System-Occupant Information),,Crash data occurring off the state highway system including occupant information for the year 2005,crash,crash_off_system_occupant_2005,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Ooff2006,Crash Data (Off System-Occupant Information),,Crash data occurring off the state highway system including occupant information for the year 2006,crash,crash_off_system_occupant_2006,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Ooff2007,Crash Data (Off System-Occupant Information),,Crash data occurring off the state highway system including occupant information for the year 2007,crash,crash_off_system_occupant_2007,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Ooff2008,Crash Data (Off System-Occupant Information),,Crash data occurring off the state highway system including occupant information for the year 2008,crash,crash_off_system_occupant_2008,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Ooff2009,Crash Data (Off System-Occupant Information),,Crash data occurring off the state highway system including occupant information for the year 2009,crash,crash_off_system_occupant_2009,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Ooff2010,Crash Data (Off System-Occupant Information),,Crash data for off-system road occupant information for the year 2010,crash_occupant,crash_off_system_occupant_info_2010,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Ooff2011,Crash Data (Off System-Occupant Information),,Crash data for off-system road occupant information for the year 2011,crash_occupant,crash_off_system_occupant_info_2011,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Ooff2012,Crash Data (Off System-Occupant Information),,Crash data for off-system road occupant information for the year 2012,crash_occupant,crash_off_system_occupant_info_2012,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Oon2005,Crash Data (On System-Occupant Information),,Crash data for on-system road occupant information for the year 2005,crash_occupant,crash_on_system_occupant_info_2005,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Oon2006,Crash Data (On System-Occupant Information),,Crash data for on-system road occupant information for the year 2006,crash_occupant,crash_on_system_occupant_info_2006,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Oon2007,Crash Data (On System-Occupant Information),,Crash data for on-system road occupant information for the year 2007,crash_occupant,crash_on_system_occupant_info_2007,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Oon2008,Crash Data (On System-Occupant Information),,Crash data for on-system road occupant information for the year 2008,crash_occupant,crash_on_system_occupant_info_2008,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Oon2009,Crash Data (On System-Occupant Information),,Crash data for on-system road occupant information for the year 2009,crash_occupant,crash_on_system_occupant_info_2009,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Oon2010,Crash Data (On System-Occupant Information),,Crash data for on-system road occupant information for the year 2010,crash_occupant,crash_on_system_occupant_info_2010,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Oon2011,Crash Data (On System-Occupant Information),,Crash data for on-system road occupant information for the year 2011,crash_occupant,crash_on_system_occupant_info_2011,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Oon2012,Crash Data (On System-Occupant Information),,Occupant information for crashes occurring on the highway system for the year 2012,crash,on_system_occupant_information_2012,not specified,gemini,gemini-3.1-flash-lite
+FL,all,QCLCD,Quality Controlled Local Climatological Data,,Quality controlled climatological data recorded at local stations,weather,quality_controlled_local_climatological_data,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Severe Weather Events,from different sources collected in an ACCESS database,,Information regarding severe weather events collected from external sources into an ACCESS database,weather,severe_weather_event_identifier,not specified,gemini,gemini-3.1-flash-lite
+FL,all,SpeedLimit2013,Speed limit Data,,Maximum legal speed limit data for the year 2013,roadway_characteristics,speed_limit_2013,miles per hour,gemini,gemini-3.1-flash-lite
+FL,all,TrafficSpeedLanes,Operations Data (Speed by Lane),,Traffic speed measurements categorized by individual travel lane,operations,traffic_speed_by_lane,miles per hour,gemini,gemini-3.1-flash-lite
+FL,all,TrafficSpeedZones,Operations Data (Speed by Zone),,Traffic speed measurements aggregated by geographic or operational zones,operations,traffic_speed_by_zone,miles per hour,gemini,gemini-3.1-flash-lite
+FL,all,Voff2005,Crash Data (Off System-Vehicle Information),,Vehicle information for crashes occurring off the highway system for the year 2005,crash,off_system_vehicle_information_2005,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Voff2006,Crash Data (Off System-Vehicle Information),,Vehicle information for crashes occurring off the highway system for the year 2006,crash,off_system_vehicle_information_2006,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Voff2007,Crash Data (Off System-Vehicle Information),,Vehicle information for crashes occurring off the highway system for the year 2007,crash,off_system_vehicle_information_2007,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Voff2008,Crash Data (Off System-Vehicle Information),,Vehicle information for crashes occurring off the highway system for the year 2008,crash,off_system_vehicle_information_2008,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Voff2009,Crash Data (Off System-Vehicle Information),,Vehicle information for crashes occurring off the state highway system for the year 2009.,crash_data,crash_off_system_vehicle_info_2009,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Voff2010,Crash Data (Off System-Vehicle Information),,Vehicle information for crashes occurring off the state highway system for the year 2010.,crash_data,crash_off_system_vehicle_info_2010,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Voff2011,Crash Data (Off System-Vehicle Information),,Vehicle information for crashes occurring off the state highway system for the year 2011.,crash_data,crash_off_system_vehicle_info_2011,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Voff2012,Crash Data (Off System-Vehicle Information),,Vehicle information for crashes occurring off the state highway system for the year 2012.,crash_data,crash_off_system_vehicle_info_2012,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Von2005,Crash Data (On System-Vehicle Information),,Vehicle information for crashes occurring on the state highway system for the year 2005.,crash_data,crash_on_system_vehicle_info_2005,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Von2006,Crash Data (On System-Vehicle Information),,Vehicle information for crashes occurring on the state highway system for the year 2006.,crash_data,crash_on_system_vehicle_info_2006,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Von2007,Crash Data (On System-Vehicle Information),,Vehicle information for crashes occurring on the state highway system for the year 2007.,crash_data,crash_on_system_vehicle_info_2007,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Von2008,Crash Data (On System-Vehicle Information),,Vehicle information for crashes occurring on the state highway system for the year 2008.,crash_data,crash_on_system_vehicle_info_2008,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Von2009,Crash Data (On System-Vehicle Information),,Vehicle information for crashes occurring on the state highway system for the year 2009.,crash_data,crash_on_system_vehicle_info_2009,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Von2010,Crash Data (On System-Vehicle Information),,Vehicle information for crashes occurring on the state highway system for the year 2010.,crash_data,crash_on_system_vehicle_info_2010,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Von2011,Crash Data (On System-Vehicle Information),,Crash data related to vehicle information on the system for the year 2011,crash,vehicle_information_on_system_2011,not specified,gemini,gemini-3.1-flash-lite
+FL,all,Von2012,Crash Data (On System-Vehicle Information),,Crash data related to vehicle information on the system for the year 2012,crash,vehicle_information_on_system_2012,not specified,gemini,gemini-3.1-flash-lite
+FL,all,lane_data,"a collection of numerous csv files, one for each day of 2011-2013",,A collection of lane data files spanning the years 2011 to 2013,infrastructure,lane_data_collection,not specified,gemini,gemini-3.1-flash-lite
+FL,all,ptms2011,Short Count Data,,Traffic short count data recorded in 2011,traffic,short_count_data_2011,count,gemini,gemini-3.1-flash-lite
+FL,all,ptms2012,Short Count Data,,Traffic short count data recorded in 2012,traffic,short_count_data_2012,count,gemini,gemini-3.1-flash-lite
+FL,all,ptms2013,Short Count Data,,Traffic short count data recorded in 2013,traffic,short_count_data_2013,count,gemini,gemini-3.1-flash-lite
+FL,all,truck_volume,Truck Volume Data,,Count of truck traffic volume,traffic,truck_volume,count,gemini,gemini-3.1-flash-lite
+FL,all,ttms2011,Continuous Count Data,,Traffic continuous count data recorded in 2011,traffic,continuous_count_data_2011,count,gemini,gemini-3.1-flash-lite
+FL,all,ttms2012,Continuous Count Data,,Traffic continuous count data recorded in 2012,traffic,continuous_count_data_2012,count,gemini,gemini-3.1-flash-lite
+FL,all,ttms2013,Continuous Count Data,,Traffic continuous count data recorded in 2013,traffic,continuous_count_data_2013,count,gemini,gemini-3.1-flash-lite
+FL,all,zone_data,"a collection of numerous csv files, one for each day of 2011-2013",,Collection of traffic zone data files covering the period 2011-2013,administrative,zone_data_collection,not specified,gemini,gemini-3.1-flash-lite
+IN,all,AADT2011_2013,Traffic Data,,Annual Average Daily Traffic volume for the years 2011 to 2013,traffic,annual_average_daily_traffic,vehicles per day,gemini,gemini-3.1-flash-lite
+IN,all,Crash2006,Crash Data,,Traffic crash data for the year 2006,crash,crash_frequency_2006,count,gemini,gemini-3.1-flash-lite
+IN,all,Crash2007,Crash Data,,Traffic crash data for the year 2007,crash,crash_frequency_2007,count,gemini,gemini-3.1-flash-lite
+IN,all,Crash2008,Crash Data,,Traffic crash data for the year 2008,crash,crash_frequency_2008,count,gemini,gemini-3.1-flash-lite
+IN,all,Crash2009,Crash Data,,Traffic crash data for the year 2009,crash,crash_frequency_2009,count,gemini,gemini-3.1-flash-lite
+IN,all,Crash2010,Crash Data,,Traffic crash data for the year 2010,crash,crash_frequency_2010,count,gemini,gemini-3.1-flash-lite
+IN,all,Crash2011,Crash Data,,Traffic crash data for the year 2011,crash,crash_frequency_2011,count,gemini,gemini-3.1-flash-lite
+IN,all,Crash2012,Crash Data,,Traffic crash data for the year 2012,crash,crash_frequency_2012,count,gemini,gemini-3.1-flash-lite
+IN,all,Crash2013,Crash Data,,Traffic crash data for the year 2013,crash,crash_frequency_2013,count,gemini,gemini-3.1-flash-lite
+IN,all,GHCN,Global Historical Climatology Network,,Global Historical Climatology Network data records.,Environmental,global_historical_climatology_network_data,not specified,gemini,gemini-3.1-flash-lite
+IN,all,INDOT_2011_Traffic_Zones,Traffic Data (20-year traffic forecast for the state highways.),,20-year traffic forecast zones for state highways.,Traffic,traffic_forecast_zones,not specified,gemini,gemini-3.1-flash-lite
+IN,all,IndianaUniversityGIS,Aerial Imagery (by county),,Aerial imagery organized by county.,Geospatial,aerial_imagery_gis,not specified,gemini,gemini-3.1-flash-lite
+IN,all,QCLCD,Quality Controlled Local Climatological Data,,Quality controlled local climatological data.,Environmental,quality_controlled_local_climatological_data,not specified,gemini,gemini-3.1-flash-lite
+IN,all,RailCrossing,Location of rail crossings,,Geographic locations of rail crossings.,Infrastructure,rail_crossing_location,coordinate,gemini,gemini-3.1-flash-lite
+IN,all,Severe Weather Events,from different sources collected in an ACCESS database,,Database of severe weather events.,Environmental,severe_weather_events,not specified,gemini,gemini-3.1-flash-lite
+NC,all,Crash2006,Crash Data,,Traffic crash data for the year 2006.,Safety,crash_data_2006,not specified,gemini,gemini-3.1-flash-lite
+NC,all,Crash2007,Crash Data,,Traffic crash data for the year 2007.,Safety,crash_data_2007,not specified,gemini,gemini-3.1-flash-lite
+NC,all,Crash2008,Crash Data,,Traffic crash data for the year 2008.,Safety,crash_data_2008,not specified,gemini,gemini-3.1-flash-lite
+NC,all,Crash2009,Crash Data,,Traffic crash data for the year 2009.,Safety,crash_data_2009,not specified,gemini,gemini-3.1-flash-lite
+NC,all,Crash2010,Crash Data,,Crash data for the year 2010,crash,crash_data_2010,not specified,gemini,gemini-3.1-flash-lite
+NC,all,Crash2011,Crash Data,,Crash data for the year 2011,crash,crash_data_2011,not specified,gemini,gemini-3.1-flash-lite
+NC,all,Crash2012,Crash Data,,Crash data for the year 2012,crash,crash_data_2012,not specified,gemini,gemini-3.1-flash-lite
+NC,all,Crash2013,Crash Data,,Crash data for the year 2013,crash,crash_data_2013,not specified,gemini,gemini-3.1-flash-lite
+NC,all,GHCN,Global Historical Climatology Network,,Global Historical Climatology Network data,environment,global_historical_climatology_network_data,not specified,gemini,gemini-3.1-flash-lite
+NC,all,Location_2011_12_06,Locations of traffic signals,,Location data of traffic signals as of 2011-12-06,infrastructure,traffic_signal_locations,not specified,gemini,gemini-3.1-flash-lite
+NC,all,NAIP2012,Aerial Imagery (by county),,National Agriculture Imagery Program aerial imagery for 2012,imagery,national_agriculture_imagery_program_2012,not specified,gemini,gemini-3.1-flash-lite
+NC,all,NC2011AADT,Traffic Data,,North Carolina Annual Average Daily Traffic for the year 2011,traffic,annual_average_daily_traffic_2011,vehicles per day,gemini,gemini-3.1-flash-lite
+NC,all,NC2012AADT,Traffic Data,,North Carolina Annual Average Daily Traffic for the year 2012,traffic,annual_average_daily_traffic_2012,vehicles per day,gemini,gemini-3.1-flash-lite
+NC,all,NC2013AADT,Traffic Data,,North Carolina Annual Average Daily Traffic for the year 2013,traffic,annual_average_daily_traffic_2013,vehicles per day,gemini,gemini-3.1-flash-lite
+NC,all,NCDOT_2012_AADT_STATIONS,Traffic volumes at traffic count stations,,Traffic volumes at traffic count stations,traffic,annual_average_daily_traffic,vehicles per day,gemini,gemini-3.1-flash-lite
+NC,all,PCS_June2010,Pavement condition rating (2010),,Pavement condition rating from 2010,infrastructure,pavement_condition_rating,not specified,gemini,gemini-3.1-flash-lite
+NC,all,QCLCD,Quality Controlled Local Climatological Data,,Quality controlled local climatological data,environment,local_climatological_data,not specified,gemini,gemini-3.1-flash-lite
+NC,all,RailCrossing,Location of rail crossings,,Location of rail crossings,infrastructure,rail_crossing_location,geographic coordinate,gemini,gemini-3.1-flash-lite
+NC,all,Rd_Char_Mlpst,road characteristics for the state road system,,Road characteristics for the state road system by milepost,infrastructure,road_characteristics_milepost,not specified,gemini,gemini-3.1-flash-lite
+NC,all,Severe Weather Events,from different sources collected in an ACCESS database,,Records of severe weather events,environment,severe_weather_events,not specified,gemini,gemini-3.1-flash-lite
+NC,all,TIMS,"511 Data - Incidents, construction, congestion, weather, etc",,"Traffic incidents, construction, congestion, and weather data",traffic,traffic_information_management_system_data,not specified,gemini,gemini-3.1-flash-lite
+NC,all,TrafficStationAADT,Multiple-year traffic counts at stations along routes,,Multiple-year traffic counts at stations along routes,traffic,traffic_station_annual_average_daily_traffic,vehicles per day,gemini,gemini-3.1-flash-lite
+NY,all,AADT2010,Traffic Data,,Traffic volume data for 2010,traffic,annual_average_daily_traffic_2010,vehicles per day,gemini,gemini-3.1-flash-lite
+NY,all,AADT2011,Traffic Data,,Traffic volume data for 2011,traffic,annual_average_daily_traffic_2011,vehicles per day,gemini,gemini-3.1-flash-lite
+NY,all,AADT2012,Traffic Data,,Annual Average Daily Traffic for the year 2012,traffic,annual_average_daily_traffic_2012,vehicles per day,gemini,gemini-3.1-flash-lite
+NY,all,Accident2006,Crash Data,,Number of accidents recorded in the year 2006,crash,accident_count_2006,count,gemini,gemini-3.1-flash-lite
+NY,all,Accident2007,Crash Data,,Number of accidents recorded in the year 2007,crash,accident_count_2007,count,gemini,gemini-3.1-flash-lite
+NY,all,Accident2008,Crash Data,,Number of accidents recorded in the year 2008,crash,accident_count_2008,count,gemini,gemini-3.1-flash-lite
+NY,all,Accident2009,Crash Data,,Number of accidents recorded in the year 2009,crash,accident_count_2009,count,gemini,gemini-3.1-flash-lite
+NY,all,Accident2010,Crash Data,,Number of accidents recorded in the year 2010,crash,accident_count_2010,count,gemini,gemini-3.1-flash-lite
+NY,all,Accident2011,Crash Data,,Number of accidents recorded in the year 2011,crash,accident_count_2011,count,gemini,gemini-3.1-flash-lite
+NY,all,Accident2012,Crash Data,,Number of accidents recorded in the year 2012,crash,accident_count_2012,count,gemini,gemini-3.1-flash-lite
+NY,all,Accident2013,Crash Data,,Number of accidents recorded in the year 2013,crash,accident_count_2013,count,gemini,gemini-3.1-flash-lite
+NY,all,Bridge,Location of bridges,,Indicator or location data for bridges,infrastructure,bridge_location,not specified,gemini,gemini-3.1-flash-lite
+NY,all,Continous_Count_2010,Continuous Count Data,,Continuous traffic count data for the year 2010,traffic_volume,continuous_traffic_count_2010,vehicle_count,gemini,gemini-3.1-flash-lite
+NY,all,Continous_Count_2011,Continuous Count Data,,Continuous traffic count data for the year 2011,traffic_volume,continuous_traffic_count_2011,vehicle_count,gemini,gemini-3.1-flash-lite
+NY,all,Continous_Count_2012,Continuous Count Data,,Continuous traffic count data for the year 2012,traffic_volume,continuous_traffic_count_2012,vehicle_count,gemini,gemini-3.1-flash-lite
+NY,all,Events511_2010,"511 Data - Incidents, construction, congestion, weather, etc",,"511 system incident, construction, congestion, and weather events for 2010",incident_management,incident_event_count_2010,count,gemini,gemini-3.1-flash-lite
+NY,all,Events511_2011,"511 Data - Incidents, construction, congestion, weather, etc",,"511 system incident, construction, congestion, and weather events for 2011",incident_management,incident_event_count_2011,count,gemini,gemini-3.1-flash-lite
+NY,all,Events511_2012,"511 Data - Incidents, construction, congestion, weather, etc",,"511 system incident, construction, congestion, and weather events for 2012",incident_management,incident_event_count_2012,count,gemini,gemini-3.1-flash-lite
+NY,all,Events511_2013,"511 Data - Incidents, construction, congestion, weather, etc",,"511 system incident, construction, congestion, and weather events for 2013",incident_management,incident_event_count_2013,count,gemini,gemini-3.1-flash-lite
+NY,all,EventsNITTEC_2011_Planned,511 Data - Planned events,,NITTEC 511 planned traffic events for 2011,incident_management,nittec_planned_event_count_2011,count,gemini,gemini-3.1-flash-lite
+NY,all,EventsNITTEC_2011_Unplanned,511 Data - Unplanned events,,NITTEC 511 unplanned traffic events for 2011,incident_management,nittec_unplanned_event_count_2011,count,gemini,gemini-3.1-flash-lite
+NY,all,EventsNITTEC_2012_Planned,511 Data - Planned events,,NITTEC 511 planned traffic events for 2012,incident_management,nittec_planned_event_count_2012,count,gemini,gemini-3.1-flash-lite
+NY,all,EventsNITTEC_2012_Unplanned,511 Data - Unplanned events,,Unplanned traffic events reported in the 511 system for the Niagara International Transportation Technology Coalition area for 2012,traffic management,unplanned_traffic_events,count,gemini,gemini-3.1-flash-lite
+NY,all,GHCN,Global Historical Climatology Network,,Climate data from the Global Historical Climatology Network,weather,global_historical_climatology_network_data,not specified,gemini,gemini-3.1-flash-lite
+NY,all,NAIP2011,Aerial Imagery (by county),,Aerial imagery from the 2011 National Agriculture Imagery Program organized by county,geospatial,aerial_imagery,not specified,gemini,gemini-3.1-flash-lite
+NY,all,NITTEC,Niagara International Transportation Technology Coalition Data Definitions,,Niagara International Transportation Technology Coalition data definitions,metadata,nittec_data_definitions,not specified,gemini,gemini-3.1-flash-lite
+NY,all,NYDOT,NYSDOT 511NY Field Definitions,,New York State Department of Transportation 511NY system field definitions,metadata,nydot_field_definitions,not specified,gemini,gemini-3.1-flash-lite
+NY,all,QCLCD,Quality Controlled Local Climatological Data,,Quality controlled local climatological weather data,weather,quality_controlled_local_climatological_data,not specified,gemini,gemini-3.1-flash-lite
+NY,all,RailCrossing,Location of rail crossings,,Geospatial location of highway-rail grade crossings,infrastructure,rail_crossing_location,coordinate,gemini,gemini-3.1-flash-lite
+NY,all,RoadwayInventory,Roadway characteristics,,Collection of physical and operational roadway characteristics,infrastructure,roadway_inventory,not specified,gemini,gemini-3.1-flash-lite
+NY,all,Severe Weather Events,from different sources collected in an ACCESS database,,Severe weather event records collected from multiple sources in an ACCESS database,weather,severe_weather_events,count,gemini,gemini-3.1-flash-lite
+NY,all,Short_Count_2010,Short Count Data,,Traffic volume data collected via short-duration counts for 2010,traffic volume,short_term_traffic_count_2010,vehicles,gemini,gemini-3.1-flash-lite
+NY,all,Short_Count_2011,Short Count Data,,Short duration traffic count data from 2011,traffic_volume,short_count_2011,not specified,gemini,gemini-3.1-flash-lite
+NY,all,Short_Count_2012,Short Count Data,,Short duration traffic count data from 2012,traffic_volume,short_count_2012,not specified,gemini,gemini-3.1-flash-lite
+PA,all,Crash2006,Crash Data,,Total crash counts for the year 2006,crash_data,crash_count_2006,count,gemini,gemini-3.1-flash-lite
+PA,all,Crash2007,Crash Data,,Total crash counts for the year 2007,crash_data,crash_count_2007,count,gemini,gemini-3.1-flash-lite
+PA,all,Crash2008,Crash Data,,Total crash counts for the year 2008,crash_data,crash_count_2008,count,gemini,gemini-3.1-flash-lite
+PA,all,Crash2009,Crash Data,,Total crash counts for the year 2009,crash_data,crash_count_2009,count,gemini,gemini-3.1-flash-lite
+PA,all,Crash2010,Crash Data,,Total crash counts for the year 2010,crash_data,crash_count_2010,count,gemini,gemini-3.1-flash-lite
+PA,all,Crash2011,Crash Data,,Total crash counts for the year 2011,crash_data,crash_count_2011,count,gemini,gemini-3.1-flash-lite
+PA,all,Crash2012,Crash Data,,Total crash counts for the year 2012,crash_data,crash_count_2012,count,gemini,gemini-3.1-flash-lite
+PA,all,Crash2013,Crash Data,,Total crash counts for the year 2013,crash_data,crash_count_2013,count,gemini,gemini-3.1-flash-lite
+PA,all,GHCN,Global Historical Climatology Network,,Global Historical Climatology Network data reference,environment,global_historical_climatology_network_identifier,not specified,gemini,gemini-3.1-flash-lite
+PA,all,MPMS_Line,,,Multi-modal Project Management System line reference,infrastructure,mpms_line_identifier,not specified,gemini,gemini-3.1-flash-lite
+PA,all,MPMS_Point,,,Multi-modal Project Management System point reference,infrastructure,mpms_point_identifier,not specified,gemini,gemini-3.1-flash-lite
+PA,all,NAIP2013,Aerial Imagery (by county),,National Agriculture Imagery Program aerial imagery for 2013 by county,geographic,naip_aerial_imagery_2013,not specified,gemini,gemini-3.1-flash-lite
+PA,all,PATraffic2011,Traffic Data,,Pennsylvania traffic data for the year 2011,traffic,traffic_volume_2011,not specified,gemini,gemini-3.1-flash-lite
+PA,all,PATraffic2012,Traffic Data,,Pennsylvania traffic data for the year 2012,traffic,traffic_volume_2012,not specified,gemini,gemini-3.1-flash-lite
+PA,all,PATraffic2013,Traffic Data,,Pennsylvania traffic data for the year 2013,traffic,traffic_volume_2013,not specified,gemini,gemini-3.1-flash-lite
+PA,all,PA_ContinuousCount,Continuous Count Data,,Pennsylvania continuous traffic count data,traffic,continuous_traffic_count,count,gemini,gemini-3.1-flash-lite
+PA,all,PA_ShortCount2011_GrowthFactor,Short Count Data,,Pennsylvania short count traffic data growth factor for 2011,traffic,short_count_growth_factor_2011,not specified,gemini,gemini-3.1-flash-lite
+PA,all,PA_ShortCount2012,Short Count Data,,Pennsylvania short count traffic data for 2012,traffic,short_count_traffic_2012,count,gemini,gemini-3.1-flash-lite
+PA,all,PA_ShortCount2013,Short Count Data,,Short count traffic data for the year 2013,traffic_volume,short_term_traffic_count_2013,vehicle_count,gemini,gemini-3.1-flash-lite
+PA,all,PA_SpeedLimit,Speed Limit Data,,Posted speed limit for the road segment,traffic_control,speed_limit,miles_per_hour,gemini,gemini-3.1-flash-lite
+PA,all,QCLCD,Quality Controlled Local Climatological Data,,Quality controlled local climatological data,environment,quality_controlled_local_climatological_data,not specified,gemini,gemini-3.1-flash-lite
+PA,all,RCRS_2011,"511 Data - Incidents, construction, congestion, weather, etc",,"511 data including incidents, construction, congestion, and weather for 2011",incident_management,roadway_condition_reporting_system_data_2011,not specified,gemini,gemini-3.1-flash-lite
+PA,all,RCRS_2012,"511 Data - Incidents, construction, congestion, weather, etc",,"511 data including incidents, construction, congestion, and weather for 2012",incident_management,roadway_condition_reporting_system_data_2012,not specified,gemini,gemini-3.1-flash-lite
+PA,all,RCRS_2013,"511 Data - Incidents, construction, congestion, weather, etc",,"511 data including incidents, construction, congestion, and weather for 2013",incident_management,roadway_condition_reporting_system_data_2013,not specified,gemini,gemini-3.1-flash-lite
+PA,all,RMSADMIN,Administrative classification of the road segment,,Administrative classification of the road segment,roadway_inventory,roadway_administrative_classification,categorical,gemini,gemini-3.1-flash-lite
+PA,all,RMSGDRAIL,Location and description of guardrails,,Location and description of guardrails,roadway_features,roadway_guardrail_location_description,not specified,gemini,gemini-3.1-flash-lite
+PA,all,RMSRRX,Location and description of at-grade railroad crossings,,Location and description of at-grade railroad crossings,railroad_infrastructure,railroad_crossing_location_description,not specified,gemini,gemini-3.1-flash-lite
+PA,all,RMSSEG,Location and physical characteristics of the road segment,,Location and physical characteristics of the road segment,roadway_inventory,roadway_segment_physical_characteristics,not specified,gemini,gemini-3.1-flash-lite
+PA,all,RMSSHLD,Location and physical characteristics of shoulders,,Location and physical characteristics of shoulders,infrastructure,shoulder_characteristics,not specified,gemini,gemini-3.1-flash-lite
+PA,all,RMSTRAFFIC,Traffic volumes,,Traffic volumes,traffic_flow,traffic_volume,vehicle count,gemini,gemini-3.1-flash-lite
+PA,all,RailCrossing,Location of rail crossings,,Location of rail crossings,infrastructure,railway_crossing_location,not specified,gemini,gemini-3.1-flash-lite
+PA,all,Severe Weather Events,from different sources collected in an ACCESS database,,Severe weather event records collected from various sources,environmental,severe_weather_event,not specified,gemini,gemini-3.1-flash-lite
+WA,all,ATRCounts2011,Continuous Count Data,,Continuous traffic count data for the year 2011,traffic_flow,atr_traffic_volume_2011,vehicle count,gemini,gemini-3.1-flash-lite
+WA,all,ATRCounts2012,Continuous Count Data,,Continuous traffic count data for the year 2012,traffic_flow,atr_traffic_volume_2012,vehicle count,gemini,gemini-3.1-flash-lite
+WA,all,ATRCounts2013,Continuous Count Data,,Continuous traffic count data for the year 2013,traffic_flow,atr_traffic_volume_2013,vehicle count,gemini,gemini-3.1-flash-lite
+WA,all,Crash2006_LRS,Crash data on LRS,,Crash data located on the Linear Referencing System for 2006,safety,crash_data_lrs_2006,not specified,gemini,gemini-3.1-flash-lite
+WA,all,Crash2006_Other,Crash data off LRS,,Crash data located off the Linear Referencing System for 2006,safety,crash_data_non_lrs_2006,not specified,gemini,gemini-3.1-flash-lite
+WA,all,Crash2007_LRS,Crash data on LRS,,Crash data located on the Linear Referencing System for 2007,safety,crash_data_lrs_2007,not specified,gemini,gemini-3.1-flash-lite
+WA,all,Crash2007_Other,Crash data off LRS,,Crash data occurrences not located on the linear referencing system for 2007,crash_data,crash_2007_off_lrs,not specified,gemini,gemini-3.1-flash-lite
+WA,all,Crash2008_LRS,Crash data on LRS,,Crash data occurrences located on the linear referencing system for 2008,crash_data,crash_2008_on_lrs,not specified,gemini,gemini-3.1-flash-lite
+WA,all,Crash2008_Other,Crash data off LRS,,Crash data occurrences not located on the linear referencing system for 2008,crash_data,crash_2008_off_lrs,not specified,gemini,gemini-3.1-flash-lite
+WA,all,Crash2009_LRS,Crash data on LRS,,Crash data occurrences located on the linear referencing system for 2009,crash_data,crash_2009_on_lrs,not specified,gemini,gemini-3.1-flash-lite
+WA,all,Crash2009_Other,Crash data off LRS,,Crash data occurrences not located on the linear referencing system for 2009,crash_data,crash_2009_off_lrs,not specified,gemini,gemini-3.1-flash-lite
+WA,all,Crash2010_LRS,Crash data on LRS,,Crash data occurrences located on the linear referencing system for 2010,crash_data,crash_2010_on_lrs,not specified,gemini,gemini-3.1-flash-lite
+WA,all,Crash2010_Other,Crash data off LRS,,Crash data occurrences not located on the linear referencing system for 2010,crash_data,crash_2010_off_lrs,not specified,gemini,gemini-3.1-flash-lite
+WA,all,Crash2011_LRS,Crash data on LRS,,Crash data occurrences located on the linear referencing system for 2011,crash_data,crash_2011_on_lrs,not specified,gemini,gemini-3.1-flash-lite
+WA,all,Crash2011_Other,Crash data off LRS,,Crash data occurrences not located on the linear referencing system for 2011,crash_data,crash_2011_off_lrs,not specified,gemini,gemini-3.1-flash-lite
+WA,all,Crash2012_LRS,Crash data on LRS,,Crash data occurrences located on the linear referencing system for 2012,crash_data,crash_2012_on_lrs,not specified,gemini,gemini-3.1-flash-lite
+WA,all,Crash2012_Other,Crash data off LRS,,Crash data occurring off the linear referencing system for the year 2012,crash_data,crash_2012_off_linear_referencing_system,not specified,gemini,gemini-3.1-flash-lite
+WA,all,Crash2013_LRS,Crash data on LRS,,Crash data occurring on the linear referencing system for the year 2013,crash_data,crash_2013_on_linear_referencing_system,not specified,gemini,gemini-3.1-flash-lite
+WA,all,Crash2013_Other,Crash data off LRS,,Crash data occurring off the linear referencing system for the year 2013,crash_data,crash_2013_off_linear_referencing_system,not specified,gemini,gemini-3.1-flash-lite
+WA,all,Events511_ Points_2013,"511 Data that are points- Incidents, construction, congestion, weather, etc",,"511 traveler information points data including incidents, construction, congestion, and weather for 2013",traffic_operations,events_511_points_2013,not specified,gemini,gemini-3.1-flash-lite
+WA,all,Events511_Lines_2011,"511 Data that are lines- Incidents, construction, congestion, weather, etc",,"511 traveler information linear data including incidents, construction, congestion, and weather for 2011",traffic_operations,events_511_lines_2011,not specified,gemini,gemini-3.1-flash-lite
+WA,all,Events511_Lines_2012,"511 Data that are lines- Incidents, construction, congestion, weather, etc",,"511 traveler information linear data including incidents, construction, congestion, and weather for 2012",traffic_operations,events_511_lines_2012,not specified,gemini,gemini-3.1-flash-lite
+WA,all,Events511_Lines_2013,"511 Data that are lines- Incidents, construction, congestion, weather, etc",,"511 traveler information linear data including incidents, construction, congestion, and weather for 2013",traffic_operations,events_511_lines_2013,not specified,gemini,gemini-3.1-flash-lite
+WA,all,Events511_Points_2011,"511 Data that are points- Incidents, construction, congestion, weather, etc",,"511 traveler information points data including incidents, construction, congestion, and weather for 2011",traffic_operations,events_511_points_2011,not specified,gemini,gemini-3.1-flash-lite
+WA,all,Events511_Points_2012,"511 Data that are points- Incidents, construction, congestion, weather, etc",,"511 traveler information points data including incidents, construction, congestion, and weather for 2012",traffic_operations,events_511_points_2012,not specified,gemini,gemini-3.1-flash-lite
+WA,all,FunctionalClass_SR,Functional classification on state routes,,Functional classification of state route roadways,roadway_characteristics,functional_class_state_route,not specified,gemini,gemini-3.1-flash-lite
+WA,all,FunctionalClass_nonSR,Functional classification on non-state routes,,Functional classification of roadways not designated as state routes,roadway_characteristics,functional_class_non_state_route,not specified,gemini,gemini-3.1-flash-lite
+WA,all,GHCN,Global Historical Climatology Network,,Identifier for the Global Historical Climatology Network,environmental_data,global_historical_climatology_network_id,not specified,gemini,gemini-3.1-flash-lite
+WA,all,NAIP2011,Aerial Imagery (by county),,National Agriculture Imagery Program aerial imagery for 2011 organized by county,geographic_data,naip_aerial_imagery_2011,not specified,gemini,gemini-3.1-flash-lite
+WA,all,QCLCD,Quality Controlled Local Climatological Data,,Quality Controlled Local Climatological Data report,environmental_data,quality_controlled_local_climatological_data,not specified,gemini,gemini-3.1-flash-lite
+WA,all,RW_AccelerationLanes2010,Acceleration lanes at intersection locations,,Presence or location of acceleration lanes at intersections as of 2010,roadway_characteristics,acceleration_lane_location_2010,not specified,gemini,gemini-3.1-flash-lite
+WA,all,RW_AccessControl2010,Type of access control along state road segments,,Type of access control along state road segments as of 2010,roadway_characteristics,access_control_type,not specified,gemini,gemini-3.1-flash-lite
+WA,all,RW_AlignmentHoriz2010,Horizontal curve characteristics,,Horizontal curvature characteristics of the roadway as of 2010,roadway_characteristics,horizontal_alignment_characteristics,not specified,gemini,gemini-3.1-flash-lite
+WA,all,RW_AlignmentVertical2010,Vertical curve characteristics,,Vertical curvature characteristics of the roadway as of 2010,roadway_characteristics,vertical_alignment_characteristics,not specified,gemini,gemini-3.1-flash-lite
+WA,all,RW_Bridge2010,Bridge locations,,Geographic locations of bridges as of 2010,roadway_characteristics,bridge_location,not specified,gemini,gemini-3.1-flash-lite
+WA,all,RW_DesSpdHorCurve20plus2010,Horizontal curves where the design speed is equal to or greater than 20 mph,,Horizontal curves with a design speed of 20 miles per hour or greater as of 2010,roadway_characteristics,horizontal_curve_design_speed_ge_20,miles per hour,gemini,gemini-3.1-flash-lite
+WA,all,RW_DesSpdHorCurveLT202010,Horizontal curves where the design speed is less than 20 mph,,Horizontal curves where the design speed is less than 20 mph,Roadway Geometry,horizontal_curve_design_speed_less_than_20_mph,miles per hour,gemini,gemini-3.1-flash-lite
+WA,all,RW_DesSpdVertCurve2010,Vertical curve design speeds,,Vertical curve design speeds,Roadway Geometry,vertical_curve_design_speed,miles per hour,gemini,gemini-3.1-flash-lite
+WA,all,RW_DividedHighway2010,Location of divided highways,,Location of divided highways,Roadway Infrastructure,divided_highway_location,not specified,gemini,gemini-3.1-flash-lite
+WA,all,RW_Intersections2010,Location and characteristics of intersections on state routes,,Location and characteristics of intersections on state routes,Roadway Infrastructure,intersection_location_and_characteristics,not specified,gemini,gemini-3.1-flash-lite
+WA,all,RW_Lanes2010,"Number of lanes, roadway widths, and surface type on state routes",,"Number of lanes, roadway widths, and surface type on state routes",Roadway Infrastructure,lane_configuration_roadway_width_and_surface_type,not specified,gemini,gemini-3.1-flash-lite
+WA,all,RW_LegalSpeedLimits2010,maximum speed limits on state routes,,Maximum speed limits on state routes,Traffic Regulation,maximum_legal_speed_limit,miles per hour,gemini,gemini-3.1-flash-lite
+WA,all,RW_Median2010,Location and characteristics of medians on state routes,,Location and characteristics of medians on state routes,Roadway Infrastructure,median_location_and_characteristics,not specified,gemini,gemini-3.1-flash-lite
+WA,all,RW_RailroadXing2010,Location of at-grade railroad crossings on state routes,,Location of at-grade railroad crossings on state routes,Roadway Infrastructure,railroad_crossing_location,not specified,gemini,gemini-3.1-flash-lite
+WA,all,RW_SULanes2010,Location and characteristics of special use lanes on state routes,,Location and characteristics of special use lanes on state routes,Roadway Infrastructure,special_use_lane_location_and_characteristics,not specified,gemini,gemini-3.1-flash-lite
+WA,all,RW_Shoulders2010,Location and characteristics of shoulders on state routes,,Location and characteristics of shoulders on state routes,Roadway Infrastructure,shoulder_location_and_characteristics,not specified,gemini,gemini-3.1-flash-lite
+WA,all,RW_Terrain2010,Terrain characteristics on state routes,,Terrain characteristics on state routes,infrastructure,roadway_terrain_type,not specified,gemini,gemini-3.1-flash-lite
+WA,all,RW_Tunnels2010,Location and characteristics of tunnels on state routes,,Location and characteristics of tunnels on state routes,infrastructure,roadway_tunnel_characteristics,not specified,gemini,gemini-3.1-flash-lite
+WA,all,RW_Turnlanes2010,Location and characteristics of dedicated turn lanes,,Location and characteristics of dedicated turn lanes,infrastructure,turn_lane_characteristics,not specified,gemini,gemini-3.1-flash-lite
+WA,all,RailCrossing,Location of rail crossings,,Location of rail crossings,infrastructure,rail_crossing_location,not specified,gemini,gemini-3.1-flash-lite
+WA,all,Severe Weather Events,from different sources collected in an ACCESS database,,Severe weather event records,environment,severe_weather_event,not specified,gemini,gemini-3.1-flash-lite
+WA,all,TrafficCounts2011,Traffic volumes counts and total truck percentages at traffic count stations,,Traffic volume counts and total truck percentages at traffic count stations,traffic,traffic_volume_count,count,gemini,gemini-3.1-flash-lite
+WA,all,TrafficCounts2011_1,Short Count Data,,Traffic short count data,traffic,traffic_short_count_data,count,gemini,gemini-3.1-flash-lite
+WA,all,TrafficCounts2012,Short Count Data,,Traffic short count data,traffic,traffic_short_count_data,count,gemini,gemini-3.1-flash-lite
+WA,all,TrafficCounts2013,Short Count Data,,Traffic short count data,traffic,traffic_short_count_data,count,gemini,gemini-3.1-flash-lite
+WA,all,TrafficSections2011,Traffic Data,,Traffic volume data for roadway sections,traffic,traffic_section_data,not specified,gemini,gemini-3.1-flash-lite
+WA,all,TrafficSections2012,Traffic Data,,Traffic data for sections recorded in 2012.,traffic_volume,traffic_section_data_2012,not specified,gemini,gemini-3.1-flash-lite
+WA,all,TrafficSections2013,Traffic Data,,Traffic data for sections recorded in 2013.,traffic_volume,traffic_section_data_2013,not specified,gemini,gemini-3.1-flash-lite
+WA,all,TrafficSectionsAADT500K2011,Annual average daily traffic volumes calculated along state routes,,Annual average daily traffic volumes calculated along state routes for 2011.,traffic_volume,traffic_sections_aadt_500k_2011,vehicle_count,gemini,gemini-3.1-flash-lite
+WA,all,WAProjects,Construction Projects,,List of construction projects in Washington state.,infrastructure,washington_construction_projects,not specified,gemini,gemini-3.1-flash-lite
